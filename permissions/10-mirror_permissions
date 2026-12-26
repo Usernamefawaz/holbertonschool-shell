@@ -1,2 +1,2 @@
 #!/bin/bash
-chmod --reference=olleh helloO
+chmod --reference=olleh hello
