@@ -1,2 +1,2 @@
 #!/bin/bash
-wc -l | tail -n +2 | tail -n +2
+wc -l | tail -n +2 | find . -type d
