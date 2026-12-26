@@ -1,2 +1,2 @@
 #!/bin/bash
-wc -l | tr ":" "\n" | echo "$PATH"
+echo "$PATH" | tr ":" "\n" | wc -l
